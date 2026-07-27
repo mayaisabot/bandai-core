@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,13 +18,21 @@
         button { background: #238636; color: white; border: none; padding: 0 20px; border-radius: 6px; font-weight: bold; cursor: pointer; transition: background 0.2s; }
         button:disabled { background: #21262d; color: #8b949e; cursor: not-allowed; border: 1px solid #30363d; }
     </style>
-    <script type="module" src="./app.js"></script>
 </head>
 <body>
 
 <div class="window-frame">
     <div class="status-header" id="progressTrack">Warming up WebGPU pipeline...</div>
     <div class="chat-area" id="screenOutput">
-        <div class="bubble ai-bubble">Core Engine Ready. Once DeepSeek-1.5B compiles to your local browser GPU, we can test custom logic constraints.</div>
+        <div class="bubble ai-bubble">Core Engine Ready. Once Qwen-1.5B compiles to your local browser GPU, we can test custom logic constraints.</div>
     </div>
     <div class="control-bar">
+        <input type="text" id="userText" placeholder="Downloading parameters..." disabled>
+        <button id="sendAction" disabled>Send</button>
+    </div>
+</div>
+
+<!-- MOVING THE SCRIPT HERE FIXES THE ERROR! -->
+<script type="module" src="./app.js"></script>
+</body>
+</html>
